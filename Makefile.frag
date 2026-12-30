@@ -58,6 +58,7 @@ BP_TESTS_C = \
   pte_ppn_oob           \
   mtime_write           \
   clint_32b_access      \
+  cbo_perm              \
   pte_reserved          \
   pte_valid_nonleaf     \
   counteren_u_mode      \
