@@ -8,7 +8,7 @@
 
 uint64_t num_traps = 0;
 
-void trap_continue() {
+__attribute__((aligned(4))) void trap_continue() {
     uint64_t return_pc;
 
     num_traps++;

@@ -6,7 +6,7 @@ volatile uint64_t illegal_count;
 static inline void pass(void) { bp_finish(0); }
 static inline void fail(void) { bp_finish(1); }
 
-void trap_continue(void)
+__attribute__((aligned(4))) void trap_continue(void)
 {
   uint64_t mcause;
   uint64_t mepc;
