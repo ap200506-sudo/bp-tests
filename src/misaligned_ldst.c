@@ -5,7 +5,7 @@
 #include <stdint.h>
 #include "bp_utils.h"
 
-void trap_store() {
+__attribute__((aligned(4))) void trap_store() {
     uint64_t mcause;
     __asm__ __volatile__ ("csrr %0, mcause" : "=r" (mcause));
 
@@ -18,7 +18,7 @@ void trap_store() {
     __asm__ __volatile__ ("mret");
 }
 
-void trap_load() {
+__attribute__((aligned(4))) void trap_load() {
     uint64_t mcause;
     __asm__ __volatile__ ("csrr %0, mcause" : "=r" (mcause));
 

@@ -1,7 +1,7 @@
 #include <stdint.h>
 #include <bp_utils.h>
 
-void trap_continue() {
+__attribute__((aligned(4))) void trap_continue() {
     uint64_t mcause;
     __asm__ __volatile__ ("csrr %0, mcause" : "=r" (mcause));
 
