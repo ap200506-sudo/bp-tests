@@ -115,6 +115,7 @@ BP_TESTS_C = \
   pmp_csr_select        \
   cbo_complete          \
   cbo_dirty_line        \
+  mem_fault_fuzz        \
 
 BP_MULTICORE_TESTS_C = \
   mc_sanity             \
